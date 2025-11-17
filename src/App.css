@@ -1,0 +1,12 @@
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    width: 200px;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 3px 3px 10px rgb(74, 56, 56);
+}
